@@ -1,0 +1,64 @@
+/*====== GRADIENT BACKGROUND ========
+ background-color: #3272A6;
+ background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#3272A6), to(#fff));
+ background: -webkit-linear-gradient(top, #fff, #3272A6);
+ background: -moz-linear-gradient(top, #fff, #3272A6);
+ background: -ms-linear-gradient(top, #fff, #3272A6);
+ background: -o-linear-gradient(top, #fff, #3272A6);
+*/
+#header {
+    background-color: lavender; 
+    color: white;
+    font: 600 18px/24px 'Montserrat', sans-serif;
+    padding: 20px;
+    padding-top: 20px;
+}
+
+#section1 {
+    background-image: url("../img/background.jpg");
+    background-color: rgba(0, 0, 139, .5);
+    background-position: center;
+    background-size: cover; /* Cover the entire window */
+    background-repeat: no-repeat;
+    position: relative;
+    overflow: hidden;
+    height: 100vh; /* Set the section height to 100% of viewport height */
+}
+
+.form_design {
+    margin: 0 auto;
+    width: 50%;
+    padding: 20px;
+    background-color: rgba(1, 0, 0, 0.5);
+    border-radius: 10px;
+}
+
+/* Custom CSS for email and password input fields */
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 15px; /* Increase padding for more space */
+    margin: 8px 0;
+    box-sizing: border-box;
+    border-radius: 15px;
+    border: none;
+    background-color: #f2f2f2;
+    font-weight: bold; /* Make text bold */
+    color: blue; /* Change text color to blue */
+    font-size: 18px; /* Increase font size */
+}
+
+input[type="submit"] {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 15px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+input[type="submit"]:hover {
+    background-color: #0056b3;
+}

@@ -1,0 +1,55 @@
+/*====== GRADIENT BACKGROUND ========*/
+#section1 {
+    background-color: #3272A6;
+    background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#3272A6), to(#fff));
+    background: -webkit-linear-gradient(top, #fff, #3272A6);
+    background: -moz-linear-gradient(top, #fff, #3272A6);
+    background: -ms-linear-gradient(top, #fff, #3272A6);
+    background: -o-linear-gradient(top, #fff, #3272A6);
+    color: white;
+    font: 600 18px/24px 'Montserrat', sans-serif;
+    padding: 20px;
+    padding-top: 20px;
+}
+
+/* Form styling */
+.form_design {
+    display: inline-block;
+    font-family: Arial, sans-serif;
+    text-align: center; 
+    background: rgba(255, 255, 255, 0.7); /* Add background color with some transparency */
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+select,
+input[type="number"],
+input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+input[type="submit"] {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 15px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+input[type="submit"]:hover {
+    background-color: #0056b3;
+}
